@@ -45,8 +45,9 @@ const PROJECTS: Project[] = [
     image: freedWorkCardPreview,
     href: "/case-studies/freed-drp",
     stats: [
-      { value: "40%", label: "Engagement", dir: "up" },
-      { value: "32%", label: "Conversion", dir: "up" },
+      // From the resume: enrollment conversion 8% → 10%
+      { value: "+25%", label: "Enrollment conversion", dir: "up" },
+      { value: "+10%", label: "Top-of-funnel", dir: "up" },
     ],
   },
   {
@@ -69,8 +70,8 @@ const PROJECTS: Project[] = [
     blurb:
       "How a credit score stopped being a number and started routing people to the right way out of debt.",
     stats: [
-      { value: "0 to 1", label: "6 months" },
-      { value: "3", label: "Products" },
+      { value: "54%", label: "Paywall starts, from 24%", dir: "up" },
+      { value: "+14%", label: "Subscriptions", dir: "up" },
     ],
   },
 ];
